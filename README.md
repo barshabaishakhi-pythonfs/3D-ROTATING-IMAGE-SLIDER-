@@ -9,4 +9,4 @@ A high-performance, interactive circular image gallery built using **Pure HTML a
 - **Responsive:** Adjusts to different screen sizes.
 
 ## How to View
-[Click here to see the Live Demo](GITHUB_PAGES_LINK_HERE)
+[Click here to see the Live Demo]( https://barshabaishakhi-pythonfs.github.io/3D-ROTATING-IMAGE-SLIDER-/)
